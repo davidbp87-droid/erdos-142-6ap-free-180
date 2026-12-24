@@ -1,6 +1,7 @@
 # Submission — Erdős Problem #142 (PARTIAL, finite)
 
 **Author:** David Balsa <davidbp87@gmail.com>
+**Repository:** https://github.com/davidbp87-droid/erdos-142-6ap-free-180
 **Publication consent:** yes.
 
 **Disclosure:** This work was prepared with AI assistance
